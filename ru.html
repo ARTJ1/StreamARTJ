@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru" data-page="ru">
+<head>
+<meta charset="utf-8">
+<!--seo-->
+<title>StreamARTJ: программа для стримов и записи на Windows</title>
+<meta name="description" content="StreamARTJ: программа для стримов на Windows, где всё уже внутри: 12 анимированных оформлений, алерты, студийный звук, размытие фона камеры, чат Twitch, YouTube, Kick и VK Видео, игры с чатом и умный свет. Перенесёт сцены из OBS.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://artj1.github.io/StreamARTJ/ru.html">
+<link rel="alternate" hreflang="en" href="https://artj1.github.io/StreamARTJ/">
+<link rel="alternate" hreflang="ru" href="https://artj1.github.io/StreamARTJ/ru.html">
+<link rel="alternate" hreflang="x-default" href="https://artj1.github.io/StreamARTJ/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="StreamARTJ">
+<meta property="og:title" content="StreamARTJ: программа для стримов и записи на Windows">
+<meta property="og:description" content="StreamARTJ: программа для стримов на Windows, где всё уже внутри: 12 анимированных оформлений, алерты, студийный звук, размытие фона камеры, чат Twitch, YouTube, Kick и VK Видео, игры с чатом и умный свет. Перенесёт сцены из OBS.">
+<meta property="og:url" content="https://artj1.github.io/StreamARTJ/ru.html">
+<meta property="og:image" content="https://artj1.github.io/StreamARTJ/media/og-ru.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://artj1.github.io/StreamARTJ/ru.html","url":"https://artj1.github.io/StreamARTJ/ru.html","name":"StreamARTJ: программа для стримов и записи на Windows","description":"StreamARTJ: программа для стримов на Windows, где всё уже внутри: 12 анимированных оформлений, алерты, студийный звук, размытие фона камеры, чат Twitch, YouTube, Kick и VK Видео, игры с чатом и умный свет. Перенесёт сцены из OBS.","inLanguage":"ru","image":"https://artj1.github.io/StreamARTJ/media/og-ru.jpg","author":{"@id":"https://artj1.github.io/#person"}}</script>
+<!--/seo-->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="media/logo.svg">
+<link rel="preload" href="fonts/Unbounded-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="StreamARTJ"><img src="media/logo.svg" alt="" width="34" height="34"><b>StreamARTJ</b></a>
+  <nav>
+    <a href="#designs" data-t="n1">Оформление</a><a href="#looks" data-t="n6">Интерфейс</a><a href="#sound" data-t="n2">Звук</a><a href="#camera" data-t="n3">Камера</a><a href="#games" data-t="n4">Игры</a><a href="#speed" data-t="n5">Скорость</a><a href="#all" data-t="n7">Всё, что умеет</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button id="lang-en" data-lang="en">EN</button><button id="lang-ru" data-lang="ru">RU</button></div>
+  <a class="btn small" href="#download" data-t="get">Скачать</a>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <canvas id="leds" aria-hidden="true"></canvas>
+  <div class="wrap herotext">
+    <h1><span class="ln"><i data-t="h1a">Весь стрим</i></span><span class="ln"><i data-t="h1b">в одной программе</i></span></h1>
+    <div class="lead">
+      <p data-t="lead">Выглядите как большой канал с первого же стрима. Оформление, студийный звук, камера, алерты, чат и игры уже внутри, искать плагины не нужно.</p>
+      <div class="row"><a class="btn" href="#download" data-t="get">Скачать</a><a class="btn ghost" href="#designs" data-t="see">Посмотреть вживую</a></div>
+    </div>
+    <ul class="trust" id="trust"><!--list--><li>Перенесёт сцены из OBS</li><li>Без водяных знаков</li><li>Без регистрации у нас</li><!--/list--></ul>
+  </div>
+  <div class="stage wrap"><div class="win" id="win">
+    <img src="media/ui-studio.webp" width="1600" height="960" data-alt="altStudio" alt="Экран «Студия» в StreamARTJ: превью эфира, сцены и микшер">
+    <div class="screen" id="heroScreen"><video muted playsinline loop></video><video muted playsinline loop></video><span class="wipe"></span></div>
+    <span class="live"><em></em><span data-t="live">В эфире</span></span>
+  </div></div>
+</section>
+
+<section class="pile" id="pile"><div class="pin">
+  <h2 class="pileA" data-t="pileA">Раньше для стрима нужна была гора программ</h2>
+  <div class="cloud" id="cloud"></div>
+  <div class="core" id="core"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0d0d0d"/><path d="M16 47 31.5 15.5 44.5 42c2.7 5.6-1.6 10.4-7.4 8.4" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/><circle cx="30.5" cy="38" r="4.4" fill="#e10600"/></svg></div>
+  <div class="pileB"><h2 data-t="pileB">Теперь это одно окно</h2><p data-t="pileC">У всего одна очередь, один стиль и одни настройки: на один и тот же донат отвечают и алерт, и свет, и чат.</p></div>
+</div></section>
+
+<section class="packs" id="designs">
+  <div class="wrap">
+    <div class="head r"><h2 data-t="packsH">Один клик, и у всего стрима новый вид</h2><p data-t="packsP">Посмотрите целый стрим в каждом оформлении: заставка, игра с камерой, разговор, перерыв и финал. Сцены, рамки, переходы и алерты рисует движок самой программы.</p></div>
+    <div class="theatre r">
+      <div class="tv" id="tv"><video id="packV" muted playsinline></video><video id="alertV" muted playsinline></video></div>
+      <div class="chap" id="chap" role="group" data-label="chapL"></div>
+      <div class="tvbar"><div><h3 id="packName"></h3><p id="packDesc"></p></div><div class="events"><p data-t="donate">Отправьте донат прямо в игру. Чем больше сумма, тем ярче алерт.</p><div id="events" role="group"></div></div></div>
+    </div>
+    <div class="reel" id="reel" role="group" aria-label="Designs"></div>
+    <dl class="facts r"><div><dt>12</dt><dd data-t="f1">анимированных паков, у каждого свои палитры</dd></div><div><dt>12</dt><dd data-t="f2">сцен в наборе: от «Скоро начнём» до вертикальной</dd></div><div><dt>25</dt><dd data-t="f3">видов полосы сбора</dd></div><div><dt>19</dt><dd data-t="f4">видов инфоблоков: расписание, правила, топ донатеров</dd></div></dl>
+  </div>
+  <div class="belt" aria-hidden="true"><div id="belt1"></div><div id="belt2"></div></div>
+</section>
+
+<section class="looks" id="looks"><div class="wrap">
+  <div class="head r"><h2 data-t="looksH">Сама программа тоже меняет облик</h2><p data-t="looksP">Выберите цвета, светлый или тёмный вид и даже форму ручек. Или включите одну настройку, и всё окно оденется в оформление вашего стрима.</p></div>
+  <div class="ptabs r" id="ptabs" role="group" data-label="pagesL"></div>
+  <div class="mirror r" id="mirror"><img width="1600" height="960" alt=""><img width="1600" height="960" alt=""></div>
+  <div class="wardrobe r"><div><h3 data-t="skinsH">Выберите облик</h3><div class="sw" id="skins" role="group"></div></div><div><h3 data-t="followH">Или как у стрима</h3><div class="sw" id="follow" role="group"></div></div></div>
+  <ul class="cols r" id="looksList"><!--list--><li><b>Пять цветовых схем</b> <span>И ещё одна на любом цвете, который вы выберете</span></li><li><b>Тёмный и светлый</b> <span>Каждая схема есть в обоих видах</span></li><li><b>Четыре стиля</b> <span>Железные фейдеры, тонкие линии, плотно или просторно</span></li><li><b>Подвижные блоки</b> <span>Переставляйте и растягивайте под свой экран</span></li><!--/list--></ul>
+</div></section>
+
+<section class="sound" id="sound"><div class="wrap">
+  <div class="head r"><h2 data-t="soundH">Голос как из студии</h2><p data-t="soundP">Автонастройка занимает 12 секунд: четыре тишины и восемь речи. Или соберите цепочку сами. Включайте модули и смотрите, что происходит с голосом.</p></div>
+  <div class="scope r"><canvas id="wave" role="img" data-label="waveL"></canvas>
+    <div class="mods" id="mods" role="group"></div><p class="note" id="modNote"></p></div>
+  <h3 class="r shotsH" data-t="shotsH">Студия звука целиком</h3>
+  <div class="shots" id="shots"></div>
+  <ul class="cols five r" id="soundList"><!--list--><li>Параметрический эквалайзер до 16 полос с живым спектром</li><li>12 профилей голоса: подкаст, радио, гарнитура, пение и другие</li><li>Своя громкость и отключение для каждой игры, чата и браузера</li><li>Музыка звучит в эфире, но не попадает в запись</li><li>Модули меняются местами на лету, без щелчков</li><!--/list--></ul>
+</div></section>
+
+<section class="camera" id="camera"><div class="wrap">
+  <div class="head r"><h2 data-t="camH">Комната остаётся за кадром</h2><p data-t="camP">Нейросеть вырезает вас покадрово, вместе с волосами и без зелёного экрана. Умные лампы подключаются к эфиру и отвечают на события.</p></div>
+  <div class="app r" id="cam" data-bg="none">
+    <div class="bar"><img src="media/logo.svg" alt=""><b>StreamARTJ</b><span class="ok"><i></i><em data-t="uiOk">Картинка в норме</em><u>60 fps</u></span><span class="air"><i></i><em data-t="uiAir">В эфире</em><u id="camTime">01:24:07</u></span></div>
+    <p class="two-tabs" id="twoTabs"></p>
+    <div class="side" id="uiSide" aria-hidden="true"></div>
+    <div class="work">
+      <div class="card view" data-tab="4">
+        <div class="pic"><canvas id="camC" width="1280" height="720" role="img" data-label="camL"></canvas>
+          <div class="cut" id="camCut" aria-hidden="true"><span data-t="uiBefore">До</span><span data-t="uiAfter">После</span></div>
+          <div class="gift" id="camGift" aria-hidden="true"><b data-t="giftH">Nova: 500 ₽</b><span data-t="giftT">Лучшему стримеру на вкусняшку</span></div></div>
+        <div class="row"><button class="btn2" id="camCmp" aria-pressed="false" data-t="uiCmp">До / после</button><code id="camInfo"></code></div>
+      </div>
+      <div class="card" data-tab="5"><h3 data-t="uiScenes">Сцены света</h3><div class="pads" id="camPads"></div></div>
+    </div>
+    <div class="ctrl">
+      <div class="card" data-tab="4"><h3 data-t="uiBg">Фон</h3><div class="tiles" id="camBg" role="group" data-label="uiBg"></div><div class="opt" id="camOpt"></div></div>
+      <div class="card" data-tab="5"><h3 data-t="uiDesk">Пульт света</h3><div class="desk" id="camDesk"></div></div>
+    </div>
+  </div>
+  <p class="note r" data-t="camNote">Здесь всё работает: двигайте фейдеры, меняйте цвет ламп, нажмите «Донат». Стример — настоящий кот, его фото оживила нейросеть.</p>
+  <ul class="cols r" id="camList"><!--list--><li><b>Автокадр</b> <span>Камера следует за вами и сама меняет план</span></li><li><b>21 цветовой профиль</b> <span>А ещё цветовые круги, кривые и гистограмма</span></li><li><b>19 схем света</b> <span>План комнаты подскажет, куда ставить лампы</span></li><li><b>Шесть семейств ламп</b> <span>Elgato, Litra, WLED, Yeelight, Magic Home, Govee</span></li><!--/list--></ul>
+</div></section>
+
+<section class="games" id="games"><div class="wrap">
+  <div class="head r"><h2 data-t="gamesH">Чат не просто смотрит, а играет</h2><p data-t="gamesP">Зрители выходят на стрим персонажами и играют прямо из чата, с какой бы площадки ни пришли. Отдельный бот и страница-оверлей не нужны.</p></div>
+  <div class="arcade r"><div class="gscreen"><video id="gameV" muted playsinline loop></video></div><div class="gtabs" id="gtabs" role="group"><!--list--><button><b>Рыбалка</b><span>Зрители закидывают удочки с пирса и спорят за улов дня.</span></button><button><b>Питомец чата</b><span>Вылупляется из яйца. Чат кормит его, играет с ним и растит вместе.</span></button><button><b>Битва с боссом</b><span>Весь чат бьёт одного босса. Он отвечает.</span></button><button><b>Гонка</b><span>Персонажи бегут круги по краю экрана.</span></button><button><b>Плинко</b><span>Шарик за баллы и надежда на ×10.</span></button><!--/list--></div></div>
+  <p class="chips r" id="gchips"><!--list--><span>Колесо фортуны</span> <span>Викторина</span> <span>Ограбление банка</span> <span>Ставки на баллы</span> <span>Голосования</span> <span>Розыгрыши</span> <span>Аукцион</span> <span>Кидание предметов в стримера</span> <span>Баллы и награды</span> <span>Видео от зрителей</span> <span>250+ персонажей</span> <!--/list--></p>
+</div></section>
+
+<section class="voice" id="voice"><div class="wrap">
+  <h2 class="r" data-t="voiceH">Скажите — и готово</h2>
+  <p class="phrase" id="phrase" aria-hidden="true"></p><p class="did" id="did" aria-hidden="true"></p>
+  <p class="r vp" data-t="voiceP">Голосовые команды распознаются на вашем компьютере. Готовые фразы есть на 14 языках, любую можно переписать. Ответ слышите только вы, в эфир он не попадает.</p>
+</div></section>
+
+<section class="chat"><div class="wrap two">
+  <div class="r"><h2 data-t="chatH">Все чаты в одной ленте</h2><p data-t="chatP">Читайте, отвечайте и модерируйте в одном месте. Эмоуты 7TV, BTTV и FFZ на месте, а донаты озвучивают нейроголоса на 31 языке.</p><ul class="plain" id="plats"><!--list--><li>Чаты Twitch, YouTube, Kick и VK Video Live</li><li>Донаты DonationAlerts и DonatePay</li><li>Музыка из Spotify, YouTube Music, Яндекс Музыки</li><li>Анонсы в Telegram и Discord</li><li>Название и категория меняются сразу везде</li><!--/list--></ul></div>
+  <div class="feed r" id="feed"></div>
+</div></section>
+
+<section class="speed" id="speed"><div class="wrap">
+  <div class="head r"><h2 data-t="speedH">Кадры остаются игре</h2><p data-t="speedP">Overwatch 2 во время записи тяжёлой сцены: камера, алерты, чат, виджеты и анимированные переходы.</p></div>
+  <div class="bars" id="bars"></div>
+  <p class="note r" data-t="speedN">Замер PresentMon 23 октября 2026: по одному прогону в 60 секунд на одном ПК, 2560×1440, без ограничения кадров. В OBS 32.1.1 та же сцена собрана из браузерных оверлеев и плагинов. Результат зависит от компьютера; в синтетическом тесте с полностью загруженной видеокартой OBS был впереди на 2–6 кадров.</p>
+  <div class="net"><div class="r"><h3 data-t="netH">Скачки Wi-Fi не портят картинку</h3><p data-t="netP">Автопилот отличает короткий провал от действительно слабой сети. За пять минут с секундными обрывами он ни разу не снизил битрейт. Обычный динамический битрейт снизил его 38 раз.</p></div><div class="r"><canvas id="net" role="img" data-label="netL"></canvas><p class="note" data-t="netN">Это схема теста, а не запись: наш держал 6000 кбит/с, обычный падал до 1800 и в среднем выдал 3317.</p></div></div>
+</div></section>
+
+<section class="move"><div class="wrap two">
+  <div class="r"><h2 data-t="moveH">Переезжаете с OBS? Берите всё</h2><p data-t="moveP">StreamARTJ только читает папку OBS и ничего в ней не меняет. Отчёт покажет, что переедет, что заменится встроенным, а что перенести нельзя.</p></div>
+  <ol class="steps" id="steps"><!--list--><li><b>Переезжает как есть</b> <span>Сцены, источники, позиции, кропы, группы, фильтры, горячие клавиши, профиль и ключ</span></li><li><b>Становится встроенным</b> <span>Браузерные алерты, чат и сборы, удаление фона, фильтры микрофона</span></li><li><b>Можно отменить</b> <span>Сначала делается копия, и одна кнопка всё возвращает</span></li><!--/list--></ol>
+</div></section>
+
+<section class="all" id="all"><div class="wrap">
+  <div class="head r"><h2 data-t="allH">Всё, что она умеет</h2><p data-t="allP">Никаких «доступно в плагине». Если это есть в списке, оно уже внутри.</p></div>
+  <label class="find r"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5,4 A6.5,6.5 0 1 1 10.5,17 A6.5,6.5 0 1 1 10.5,4 Z M15.5,15.5 L20.5,20.5"/></svg><input type="search" id="find" data-ph="findP" autocomplete="off"><output id="found" aria-live="polite"></output></label>
+  <div class="tries r" id="tries"></div>
+  <div class="every" id="every"><!--list--><section class="grp"><h3>Сцены и переходы</h3><ul><li>Студия с живым превью, слоями, кропом, группами и прилипанием</li><li>Переход, при котором камера и панели сами плавно переезжают на новые места</li><li>Затухание, сдвиг, своё видео или переход из набора со звуком</li><li>Анимации любого источника: по клавише, событию, команде чата или сцене</li><li>Тени, рамки и шейдеры: VHS, глитч, ЭЛТ, хроматика</li><li>Сцены переключаются сами: по окну, голосу, времени или бездействию</li><li>Горячие клавиши работают в игре, есть рация и кнопка кашля</li></ul></section><section class="grp"><h3>Оформление и виджеты</h3><ul><li>12 анимированных наборов с палитрами и свои наборы одним файлом</li><li>Чат на экране в стиле оформления</li><li>Сборы и цели в 25 видах</li><li>19 инфоблоков: расписание, правила, топ донатеров, последние события</li><li>Обратный отсчёт, секундомер и марафон, который продлевают донаты</li><li>Сейчас играет: Spotify, YouTube Music, Яндекс Музыка и любой плеер Windows</li><li>Визуализатор звука, счётчики и стена эмоутов из чата</li><li>Клавиатура, мышь и геймпад на экране</li><li>Говорящий аватар вместо камеры</li></ul></section><section class="grp"><h3>Алерты и донаты</h3><ul><li>Алерты на восемь видов событий, для крупных сумм отдельное шоу</li><li>Свой редактор алертов со слоями и ключевыми кадрами</li><li>Мост с After Effects в обе стороны</li><li>Озвучка донатов: 10 нейроголосов, 31 язык, прямо на вашем ПК</li><li>Голосовые донаты, записанные зрителями</li><li>Одна очередь: алерты не накладываются друг на друга</li><li>На событие отвечают и лампы, и звук, и чат</li></ul></section><section class="grp"><h3>Звук</h3><ul><li>Автонастройка микрофона за 12 секунд и 12 профилей голоса</li><li>Шумоподавление RNNoise или NVIDIA</li><li>Эквалайзер, компрессоры, де-эссер, эксайтер и лимитер в живом рэке</li><li>Отдельная громкость для каждой программы</li><li>Музыка не попадает в запись и в записи Twitch</li><li>Саундпад для вас и для зрителей за баллы</li><li>Послушать свой голос с обработкой до эфира</li></ul></section><section class="grp"><h3>Камера</h3><ul><li>Удаление, размытие или замена фона без хромакея</li><li>Автокадр, который следует за вами</li><li>Автосвет, 21 цветовой профиль, круги и кривые</li><li>Подсветка лица, будто стоит ещё одна лампа</li><li>Профили камеры для дня, ночи и разных комнат</li></ul></section><section class="grp"><h3>Свет</h3><ul><li>Пульт для Elgato, Litra, WLED, Yeelight, Magic Home и Govee</li><li>19 схем света с планом комнаты</li><li>Автопилот, который настраивает лампы по картинке с камеры</li><li>Сцены света, которые меняются вместе со сценами стрима</li><li>Реакции на донаты с безопасной частотой вспышек</li></ul></section><section class="grp"><h3>Чат и модерация</h3><ul><li>Twitch, YouTube, Kick и VK Video Live в одной ленте</li><li>Один ответ уходит во все чаты, где вы вошли</li><li>Эмоуты 7TV, BTTV и FFZ</li><li>Встроенный бот: команды, сообщения по таймеру, счётчики и переменные</li><li>Фильтры спама и карточки зрителей с историей</li><li>Статистика текущего и прошлых стримов хранится на вашем ПК</li></ul></section><section class="grp"><h3>Игры со зрителями</h3><ul><li>250+ персонажей, которыми зрители выходят на экран</li><li>Рыбалка с пирса и улов дня</li><li>Общий питомец чата: вылупляется, ест, играет и взрослеет</li><li>Босс, гонки, плинко, викторина и ограбление банка</li><li>Колесо фортуны, розыгрыши и аукцион</li><li>Голосования и ставки сразу на всех площадках</li><li>Баллы зрителей и магазин наград на любой площадке</li><li>Видео от зрителей с одобрением, паузой и пропуском</li><li>Зрители за баллы нажимают клавиши в вашей игре</li><li>Кидание предметов в стримера</li></ul></section><section class="grp"><h3>Эфир</h3><ul><li>Twitch, YouTube, Kick, VK Video Live или свой RTMP-сервер</li><li>Одновременный вертикальный эфир для TikTok или Shorts</li><li>H.264, HEVC и AV1, Twitch Enhanced Broadcasting</li><li>Автопилот битрейта и проверка канала перед эфиром</li><li>Состояние эфира простыми словами</li><li>Название и категория сразу везде, анонсы в Telegram и Discord</li></ul></section><section class="grp"><h3>Запись и моменты</h3><ul><li>Запись вместе с эфиром и со своим качеством</li><li>Замедленный повтор момента прямо в эфире</li><li>Клипы Twitch по клавише, голосом или из чата</li><li>Главы в записи и готовые таймкоды для YouTube</li><li>Вертикальная запись для коротких видео</li></ul></section><section class="grp"><h3>Управление без мыши</h3><ul><li>Голосовые команды на 14 языках без интернета</li><li>Stream Deck, Touch Portal, Streamer.bot, Mix It Up и SAMMI</li><li>Живые субтитры на вашем ПК с переводом на 10 языков</li><li>Готовые реакции: если случилось это, сделай то</li></ul></section><section class="grp"><h3>Спонсоры и статистика игр</h3><ul><li>Рекламные форматы в цветах бренда</li><li>Вставьте письмо рекламодателя: сроки, ссылка и промокод заполнятся</li><li>Расписание, команда с промокодом и отчёт с кадрами</li><li>Победы, поражения и ранг: Overwatch 2 сам, ранги Apex Legends</li></ul></section><section class="grp"><h3>Надёжность</h3><ul><li>Эфир идёт дальше, даже если окно программы зависло</li><li>Импорт из OBS с отчётом, копией и отменой</li><li>Ключ трансляции зашифрован средствами Windows и не покидает ПК</li><li>Подписанные обновления, которые ставятся сами</li></ul></section><!--/list--></div>
+  <p class="none" id="none" data-t="noneT" hidden>В списке такого нет. Попробуйте слово короче.</p>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap two">
+  <div class="r sticky"><h2 data-t="faqH">Честные вопросы</h2><p data-t="faqP">Ответы без мелкого шрифта.</p><a class="btn" href="#download" data-t="get">Скачать</a></div>
+  <div class="qa r" id="qa"><!--list--><details><summary>Сколько это стоит?</summary><p>Условия ещё не окончательные. Мы опубликуем их до публичного выхода, и вы узнаете их раньше, чем скачаете программу.</p></details><details><summary>Я годами настраивал OBS. Всё пропадёт?</summary><p>Нет. StreamARTJ только читает папку OBS. Сцены, фильтры и горячие клавиши копируются, сам OBS работает как раньше, а импорт можно отменить.</p></details><details><summary>Игра не начнёт тормозить?</summary><p>В нашем тесте Overwatch 2 осталось 434 кадра из 461, а с такой же сценой в OBS — 417. Оверлеи рисует движок, а не набор браузерных страниц. Ваши цифры зависят от компьютера.</p></details><details><summary>А если программа зависнет в эфире?</summary><p>Движок работает отдельным процессом. Если окно зависнет или упадёт, эфир продолжится, а окно подключится к нему снова.</p></details><details><summary>Нужна регистрация?</summary><p>У нас — нет. Войти в Twitch, YouTube и другие площадки нужно только там, где без этого никак, например чтобы писать в чат.</p></details><details><summary>Куда уходят мои данные?</summary><p>Настройки, статистика и ключи остаются на вашем компьютере. Голосовые команды, субтитры и озвучка донатов тоже работают на нём.</p></details><details><summary>Чего пока нет?</summary><p>Интерфейс пока только на русском, версий для macOS и Linux нет. Плагины VST3 и NDI не поддерживаются.</p></details><!--/list--></div>
+</div></section>
+
+<section class="start"><div class="wrap">
+  <h2 class="r" data-t="startH">Первый эфир по шагам</h2>
+  <ol class="four" id="four"><!--list--><li><b>Перенесите OBS или начните с нуля</b> <span>Сцены и ключ трансляции переедут сами</span></li><li><b>Выберите оформление</b> <span>Сцены, рамка и алерты появятся в один клик</span></li><li><b>Помолчите и поговорите</b> <span>12 секунд, и микрофон настроен</span></li><li><b>Выходите в эфир</b> <span>Связь программа проверит заранее</span></li><!--/list--></ol>
+</div></section>
+
+<section class="get" id="download"><div class="wrap">
+  <svg class="bigmark" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 47 31.5 15.5 44.5 42c2.7 5.6-1.6 10.4-7.4 8.4" pathLength="1"/><circle cx="30.5" cy="38" r="4.4"/></svg>
+  <h2 data-t="getH">Выходите в эфир с одной программой</h2><p data-t="getP">Одна установка вместо десятка плагинов. Без водяных знаков.</p>
+  <div id="dl"></div>
+  <ul class="plain spec" id="spec"><!--list--><li>Windows 10 и 11, 64-бит</li><li>Для нейросетевых функций желательна видеокарта</li><li>Интерфейс пока на русском</li><li>Обновляется сама</li><!--/list--></ul>
+</div></section>
+</main>
+<dialog id="zoom"><button data-t="close">Закрыть</button><img alt=""></dialog>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="media/logo.svg" alt="" width="34" height="34"><b>StreamARTJ</b></a><p data-t="foot">Имена, сообщения и донаты на странице — примеры, а гонку для неё сгенерировала нейросеть. Twitch, YouTube, Kick, OBS и другие названия принадлежат их владельцам.</p></div></footer>
+<script src="text.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

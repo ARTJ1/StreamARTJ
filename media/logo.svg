@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- StreamARTJ «Пик-AJ»: master for 32 px and up -->
+  <rect width="64" height="64" rx="14" fill="#0D0D0D"/>
+  <path d="M16 47 31.5 15.5 44.5 42c2.7 5.6-1.6 10.4-7.4 8.4" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="30.5" cy="38" r="4.4" fill="#E10600"/>
+</svg>
